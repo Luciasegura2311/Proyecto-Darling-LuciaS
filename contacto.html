@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Contacto - Darling</title>
+  <link rel="stylesheet" href="css/Diseno.css">
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="contenedor header-caja">
+      <a href="index.html" class="logo">Darling<span>.</span></a>
+
+      <nav class="menu" id="menuNav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <div class="header-iconos">
+        <a href="admin.html" class="link-admin">Admin</a>
+        <a href="carrito.html" class="carrito-icono">&#128722;<span id="numeroCarrito">0</span></a>
+        <button class="boton-menu" onclick="abrirMenu()">&#9776;</button>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main>
+
+  <section class="encabezado">
+    <div class="contenedor">
+      <h1>Contactanos</h1>
+    </div>
+  </section>
+
+ 
+  <section class="seccion">
+    <div class="contenedor contacto">
+
+  
+      <div class="contacto-info">
+        <h3>Contactanos</h3>
+        <p>Tienes dudas sobre una pieza o quieres una cita privada? Escribenos y te respondemos en menos de 24 horas.</p>
+
+        <ul>
+          <li><strong>Correo:</strong><br>hola@darling-joyeria.com</li>
+          <li><strong>Telefono:</strong><br>+8002256222</li>
+          <li><strong>Horario:</strong><br>Lun a Sab, 10:00 - 20:00</li>
+        </ul>
+
+      </div>
+
+      <div class="contacto-form">
+        <div class="campo">
+          <label>Nombre</label>
+          <input type="text" id="cNombre" placeholder="Nombre">
+        </div>
+        <div class="campo">
+          <label>Correo</label>
+          <input type="email" id="cCorreo" placeholder="nombre@correo.com">
+        </div>
+        <div class="campo">
+          <label>Mensaje</label>
+          <textarea id="cMensaje" placeholder="Escribe tu mensaje..."></textarea>
+        </div>
+        <button class="boton boton-dorado boton-ancho" onclick="enviarMensaje()">Enviar mensaje</button>
+      </div>
+
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-caja">
+      <div class="footer-marca">
+        <div class="footer-logo">Darling<span>.</span></div>
+        <p>Joyeria de lujo hecha a mano</p>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Tienda</h4>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="carrito.html">Carrito</a>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Darling</h4>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="admin.html">Admin</a>
+      </div>
+
+    </div>
+
+    <div class="footer-abajo">2026 Joyeria Darling. Todos los derechos reservados.</div>
+
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script>
+    
+    function enviarMensaje() {
+      let nombre = document.getElementById("cNombre").value;
+      let correo = document.getElementById("cCorreo").value;
+      let mensaje = document.getElementById("cMensaje").value;
+
+      if (nombre == "" || correo == "" || mensaje == "") {
+        alert("Por favor llena todos los campos.");
+        return;
+      }
+
+      alert("Gracias " + nombre + "! Recibimos tu mensaje.");
+      document.getElementById("cNombre").value = "";
+      document.getElementById("cCorreo").value = "";
+      document.getElementById("cMensaje").value = "";
+    }
+
+    actualizarNumeroCarrito();
+  </script>
+  
+</body>
+</html>

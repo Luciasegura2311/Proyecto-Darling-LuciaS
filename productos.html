@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Productos - Darling</title>
+ 
+  <link rel="stylesheet" href="css/Diseno.css">
+</head>
+<body>
+
+ 
+  <header class="header">
+    <div class="contenedor header-caja">
+      <a href="index.html" class="logo">Darling<span>.</span></a>
+
+      <nav class="menu" id="menuNav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <div class="header-iconos">
+        <a href="admin.html" class="link-admin">Admin</a>
+        <a href="carrito.html" class="carrito-icono">&#128722;<span id="numeroCarrito">0</span></a>
+        <button class="boton-menu" onclick="abrirMenu()">&#9776;</button>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main>
+
+  <section class="encabezado">
+    <div class="contenedor">
+      <h1>Nuestros productos</h1>
+      <p>Explora todo el catalogo de joyeria Darling.</p>
+    </div>
+  </section>
+
+ 
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="filtros" id="filtros"></div>
+      <div class="grid-productos" id="listaProductos"></div>
+    </div>
+  </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-caja">
+      <div class="footer-marca">
+        <div class="footer-logo">Darling<span>.</span></div>
+        <p>Joyeria de lujo hecha a mano</p>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Tienda</h4>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="carrito.html">Carrito</a>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Darling</h4>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="admin.html">Admin</a>
+      </div>
+
+    </div>
+
+    <div class="footer-abajo">2026 Joyeria Darling. Todos los derechos reservados.</div>
+
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/productos.js"></script>
+  
+</body>
+</html>

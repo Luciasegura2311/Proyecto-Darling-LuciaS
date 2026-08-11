@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Nosotros - Darling</title>
+  
+  <link rel="stylesheet" href="css/Diseno.css">
+</head>
+<body>
+
+ 
+  <header class="header">
+    <div class="contenedor header-caja">
+      <a href="index.html" class="logo">Darling<span>.</span></a>
+
+      <nav class="menu" id="menuNav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <div class="header-iconos">
+        <a href="admin.html" class="link-admin">Admin</a>
+        <a href="carrito.html" class="carrito-icono">&#128722;<span id="numeroCarrito">0</span></a>
+        <button class="boton-menu" onclick="abrirMenu()">&#9776;</button>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main>
+
+  
+  <section class="encabezado">
+    <div class="contenedor">
+      <h1>Nuestra historia</h1>
+      <p>Artesania, etica y diseno atemporal desde 1998.</p>
+    </div>
+  </section>
+
+  
+  <section class="seccion">
+    <div class="contenedor about">
+
+      <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80" alt="Taller de joyeria">
+
+      <div>
+        <p class="arriba" style="text-transform:uppercase; letter-spacing:3px; font-size:12px; color:#c79a3f; margin-bottom:10px;">Casa Darling</p>
+        <h2>Joyas hechas para durar generaciones</h2>
+        <p>Darling nacio en un pequeno taller con una idea simple: crear joyas que se sientan tan personales como las historias que acompanan. Cada pieza se hace a mano con oro de 18k y piedras de origen responsable.</p>
+        <p>Mas de dos decadas despues, seguimos fieles a ese principio. No producimos en masa: disenamos piezas atemporales, pensadas para acompanarte toda la vida.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="seccion" style="background:#f4f4f2;">
+    
+    <div class="contenedor about-numeros">
+      <div class="about-numero">
+        <div class="n">1998</div>
+        <div class="t">Ano de fundacion</div>
+      </div>
+
+      <div class="about-numero">
+        <div class="n">18k</div>
+        <div class="t">Oro certificado</div>
+      </div>
+
+      <div class="about-numero">
+        <div class="n">100%</div>
+        <div class="t">Hecho a mano</div>
+      </div>
+
+    </div>
+
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-caja">
+      <div class="footer-marca">
+        <div class="footer-logo">Darling<span>.</span></div>
+        <p>Joyeria de lujo hecha a mano.</p>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Tienda</h4>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="carrito.html">Carrito</a>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Darling</h4>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="admin.html">Admin</a>
+      </div>
+
+    </div>
+
+    <div class="footer-abajo">2026 Joyeria Darling. Todos los derechos reservados.</div>
+
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script>actualizarNumeroCarrito();</script>
+
+</body>
+</html>

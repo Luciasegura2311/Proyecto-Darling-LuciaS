@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Darling</title>
+
+  
+  <link rel="stylesheet" href="css/Diseno.css">
+
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="contenedor header-caja">
+      <a href="index.html" class="logo">Darling<span>.</span></a>
+
+      <nav class="menu" id="menuNav">
+
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+
+      </nav>
+
+      <div class="header-iconos">
+        <a href="admin.html" class="link-admin">Admin</a>
+        <a href="carrito.html" class="carrito-icono">&#128722;<span id="numeroCarrito">0</span></a>
+
+        <button class="boton-menu" onclick="abrirMenu()">&#9776;</button>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+  
+  <section class="encabezado">
+    <div class="contenedor">
+      <h1>Panel de administracion</h1>
+      <p>Agrega productos nuevos al catalogo</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="admin-grid">
+        
+        <div class="admin-form">
+          <h2>Nuevo producto</h2>
+
+          <div class="campo">
+            <label>Nombre</label>
+            <input type="text" id="nombre" placeholder="Ej: Aurora Ring">
+          </div>
+
+          <div class="campo">
+
+            <label>Coleccion</label>
+            <select id="coleccion">
+              <option value="Summer">Summer</option>
+              <option value="Eternal">Eternal</option>
+              <option value="Minimal">Minimal</option>
+              <option value="Heritage">Heritage</option>
+            </select>
+
+          </div>
+
+          <div class="campo">
+            <label>Precio</label>
+            <input type="number" id="precio" placeholder="120.00">
+          </div>
+
+          <div class="campo">
+            <label>Precio de oferta (opcional)</label>
+            <input type="number" id="precioOferta" placeholder="Dejar vacio si no hay oferta">
+          </div>
+
+          <div class="campo">
+            <label>URL de la imagen (opcional)</label>
+            <input type="text" id="imagen" placeholder="https://...">
+          </div>
+
+          <div class="campo">
+            <label>Descripcion</label>
+            <textarea id="descripcion" placeholder="Describe la pieza..."></textarea>
+          </div>
+
+          <div class="campo campo-check">
+            <input type="checkbox" id="enStock" checked>
+            <label>Hay stock disponible</label>
+          </div>
+
+          <button class="boton boton-dorado boton-ancho" onclick="guardarProducto()">Agregar producto</button>
+        </div>
+
+        
+        <div class="admin-lista" id="listaAdmin"></div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-caja">
+      <div class="footer-marca">
+        <div class="footer-logo">Darling<span>.</span>
+        </div>
+        <p>Joyeria de lujo hecha a mano</p>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Tienda</h4>
+        <a href="productos.html">Productos</a>
+        <a href="colecciones.html">Colecciones</a>
+        <a href="carrito.html">Carrito</a>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Darling</h4>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="admin.html">Admin</a>
+      </div>
+
+    </div>
+
+    <div class="footer-abajo">2026 Joyeria Darling. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>
